@@ -11,15 +11,21 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
+
 1.First we should open the fusion 360,then select new to create a new project.
+
 2.We should select the view as front or top or which view we want. 
+
 3.Then click create sketch to start our project.
 
 <img width="1086" height="766" alt="image" src="https://github.com/user-attachments/assets/e5857199-ded9-46cd-972b-5cae6649a4b6" />
 
+
 4.Draw the required base profile using the Line and Arc tools as shown in the given drawing.
+
 5. Use the Circle tool to draw the circular portion and apply the given dimensions of Ø16 mm
 and R16 mm.
+
 6. Use the Line tool to draw the rectangular portions according to the given dimensions.
 
 
